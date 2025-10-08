@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pytest
+SQLAlchemy
+PyMySQL
+pydantic-settings
+passlib[bcrypt]
+argon2-cffi
+alembic
